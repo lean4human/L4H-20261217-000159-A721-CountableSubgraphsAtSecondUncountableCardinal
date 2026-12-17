@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000159-A721-CountableSubgraphsAtSecondUncountableCardinal",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e56daf65bc18187b04e7af7ddfbc302a3d3827f6e5d44307f54a347c52258ba4",
+      "source": {
+        "revision": "03ac29c9ef51fbebba6d1c5eecf431d7642e560c",
+        "path": "README.md",
+        "sha256": "f29e42cd30d84f14b24d188b9cbaf1c912a6d81faae54750701afde72fd2b2bc",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal"
+        ],
+        "locator": "Erdős Problems 918, first question in the statement box. Historical sources are Erdős and Hajnal (1968), Section 3, Problem 2, printed p. 87, and Erdős (1969), Section 2, printed p. 28, first question after “Here we mention only two of the simplest ones.”",
+        "prior_credit": "Erdős and Hajnal posed the related question under GCH in 1968. Erdős restated it in 1969 using an exact subgraph chromatic number. This target uses Bloom’s transcription with a countable upper bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a graph $G$ on exactly $\\aleph_2$ vertices with $\\chi(G)=\\aleph_2$ such that every subgraph $H$ on exactly $\\aleph_1$ vertices satisfies $\\chi(H)\\leq\\aleph_0$?",
+          "title": "Erdős Problem 918, graph coloring at the second uncountable cardinal",
+          "value": "This question asks how far the chromatic number of a graph can exceed the chromatic numbers of all its uncountable subgraphs of a fixed size."
+        },
+        "zh": {
+          "statement": "是否存在图 $G$，恰有 $\\aleph_2$ 个顶点且色数 $\\chi(G)=\\aleph_2$，使得每个恰有 $\\aleph_1$ 个顶点的子图 $H$ 都满足 $\\chi(H)\\leq\\aleph_0$？",
+          "title": "Erdős 第 918 题第一问 第二不可数基数上的图染色",
+          "value": "该问题考察整图的色数能在多大程度上超出所有指定大小的不可数子图的色数。"
+        }
+      }
+    }
+  }
 }
